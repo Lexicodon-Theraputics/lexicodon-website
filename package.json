@@ -1,0 +1,9 @@
+{
+  "name": "lexicodon-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lexicodon Therapeutics website, implemented from the approved Figma English design.",
+  "type": "module",
+  "scripts": {"build": "node scripts/build.mjs", "dev": "node scripts/serve.mjs", "check": "node scripts/check.mjs"},
+  "engines": {"node": ">=20"}
+}

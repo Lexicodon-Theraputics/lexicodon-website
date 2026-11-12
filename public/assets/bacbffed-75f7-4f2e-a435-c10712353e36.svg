@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="172" height="168" viewBox="0 0 172 168" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="stroke0_0_31" fill="white">
+<path d="M172 84C172 130.392 133.496 168 86 168C38.5035 168 0 130.392 0 84C0 37.6081 38.5035 0 86 0C133.496 0 172 37.6081 172 84Z"/>
+</mask>
+<ellipse id="Inner orbit" opacity="0.11" cx="86" cy="84" rx="86" ry="84" stroke-width="1.42857" stroke="#641D38" mask="url(#stroke0_0_31)"/>
+</svg>

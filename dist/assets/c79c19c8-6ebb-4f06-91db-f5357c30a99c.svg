@@ -1,0 +1,21 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="914.286" height="485.714" viewBox="0 0 914.286 485.714" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Mask group">
+<circle id="Outer precision orbit" opacity="0.09" cx="457.143" cy="281.429" r="143.121" stroke-width="0.9" stroke="#641D38"/>
+<circle id="Continuous track" opacity="0.07" cx="457.143" cy="281.429" r="122.143" stroke-width="7.14286" stroke="#641D38"/>
+<g id="Clockwise arc 1">
+<path id="Vector" d="M478.973 157.624C496.687 160.748 513.524 167.636 528.348 177.824C543.172 188.012 555.637 201.263 564.901 216.681C574.165 232.099 580.013 249.326 582.049 267.197C584.085 285.069 582.263 303.169 576.704 320.276" stroke-width="1.78571" stroke-linecap="round" stroke="#641D38"/>
+<path id="Vector_2" d="M583.208 314.128L576.704 320.276L575.056 311.479" stroke-width="1.78571" stroke-linecap="round" stroke-linejoin="round" stroke="#641D38"/>
+</g>
+<g id="Clockwise arc 2">
+<path id="Vector_3" d="M553.446 362.236C541.884 376.015 527.499 387.153 511.264 394.896C495.029 402.64 477.321 406.81 459.337 407.124C441.352 407.438 423.51 403.889 407.014 396.716C390.519 389.544 375.755 378.915 363.719 365.548" stroke-width="1.78571" stroke-linecap="round" stroke="#641D38"/>
+<path id="Vector_4" d="M365.792 374.255L363.719 365.548L372.161 368.519" stroke-width="1.78571" stroke-linecap="round" stroke-linejoin="round" stroke="#641D38"/>
+</g>
+<g id="Clockwise arc 3">
+<path id="Vector_5" d="M339.01 324.425C332.858 307.523 330.405 289.497 331.816 271.565C333.227 253.633 338.47 236.213 347.191 220.481C355.911 204.749 367.906 191.072 382.365 180.372C396.824 169.673 413.411 162.201 431.005 158.461" stroke-width="1.78571" stroke-linecap="round" stroke="#641D38"/>
+<path id="Vector_6" d="M422.429 155.903L431.005 158.461L424.211 164.287" stroke-width="1.78571" stroke-linecap="round" stroke-linejoin="round" stroke="#641D38"/>
+</g>
+<g id="Model detail leader">
+<path id="Vector_7" d="M550.508 54.2857H551.198M603.633 54.2857H602.943M554.647 54.2857H556.027M559.477 54.2857H560.857M564.307 54.2857H565.686M569.136 54.2857H570.516M573.966 54.2857H575.345M578.795 54.2857H580.175M583.625 54.2857H585.005M588.454 54.2857H589.834M593.284 54.2857H594.664M598.113 54.2857H599.493" stroke-width="0.714286" stroke="#641D38" stroke-opacity="0.3"/>
+</g>
+</g>
+</svg>
